@@ -21,6 +21,7 @@ I made both loops in [Shape Lab](https://github.com/yhq777/proof-of-merge). [Dra
 
 ### Recent pull requests
 
+**[T3 Code · merged](https://github.com/pingdotgg/t3code/pull/54378)** — An empty URL and a quoted space led to different Git repositories. I checked the fix against 270 configurations. [Try the two cases](https://yhq777.github.io/#t3) or see [the maintainer’s before and after screenshots](https://github.com/pingdotgg/t3code/pull/54378#issuecomment-7654730584).
+
 - [npm CLI](https://github.com/npm/cli/pull/10447) — apply a package override when a transitive dependency uses an alias.
-- [T3 Code](https://github.com/pingdotgg/t3code/pull/54378) — respect empty Git remote URLs when importing sessions.
 - [Orca](https://github.com/stablyai/orca/pull/65625) — open a PR worktree even when Git has no local remote-tracking ref.
