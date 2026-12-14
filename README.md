@@ -1,41 +1,34 @@
-# Huaiqian Ye
+[![Huaiqian Ye · Beihang University · Developer tools, interactive objects and films](./cover.png)](https://yhq777.github.io/?style=paper)
 
-I study at Beihang University. I build developer tools, work on bilingual subtitles, and make instruments and sculptures with code.
+[**Portfolio**](https://yhq777.github.io/?lang=en)　 [中文主页](https://yhq777.github.io/?lang=zh)　 [Open source](https://yhq777.github.io/contributions/?lang=en)　 [Short films](https://yhq777.github.io/?lang=en#film)
 
-[Portfolio](https://yhq777.github.io/) · [中文主页](https://yhq777.github.io/?lang=zh) · [Pull requests](https://github.com/search?q=is%3Apr+author%3Ayhq777&type=pullrequests)
+I study at Beihang University. I make tools for developers and bilingual editors. I also like finding out what a piece of code sounds like, or what shadow it casts.
 
-### What does a gearbox sound like?
+### What can one object do twice?
 
-[<img width="585" src="https://raw.githubusercontent.com/yhq777/brass-choir/v0.1.0/media/cover.jpg" alt="Brass Choir, an animated planetary gearbox with three gemstone voices.">](https://yhq777.github.io/brass-choir/?lang=en#instrument)
+[<img align="right" width="34%" src="https://raw.githubusercontent.com/yhq777/proof-of-merge/v0.2.0/lab/examples/eclipse.gif" alt="An orange sculpture turns from a crescent to a sun.">](https://yhq777.github.io/proof-of-merge/lab/?puzzle=1)
 
-Three jewels pass sixteen lights. [Change one note](https://yhq777.github.io/brass-choir/?lang=en#instrument) and listen for it in three octaves. [Watch the 16-second film](https://yhq777.github.io/brass-choir/media/brass-choir.mp4) or [get the animated model, MIDI and code](https://github.com/yhq777/brass-choir).
+**[Shape Lab](https://yhq777.github.io/proof-of-merge/lab/)** turns two drawings into one sculpture. A missing row in the sun also breaks the moon. [Can you fix both with one pixel?](https://yhq777.github.io/one-pixel/)
 
-### A message hidden in the water
+**[Underlight](https://yhq777.github.io/underlight/)** puts “good night” in the sky and “I miss you” in its reflection. Drag sideways to see where the second message hides.
 
-[Underlight](https://yhq777.github.io/underlight/) arranges 1,314 lights to spell “good night” in the air and “I miss you” in a lake. Drag sideways to see how the points line up. [Write your own](https://yhq777.github.io/underlight/) · [Projection math and source](https://github.com/yhq777/underlight)
+**[Brass Choir](https://yhq777.github.io/brass-choir/?lang=en#instrument)** passes one melody between three gemstones. Edit a note and follow it through three octaves. [Film, MIDI and animated model](https://github.com/yhq777/brass-choir)
 
-### Can you reconnect a moon with one pixel?
+<br clear="right">
 
-[<img width="236" src="https://raw.githubusercontent.com/yhq777/proof-of-merge/v0.2.0/lab/examples/eclipse.gif" alt="An orange sculpture turns from a crescent to a sun.">](https://yhq777.github.io/proof-of-merge/lab/?puzzle=1) [<img width="236" src="https://raw.githubusercontent.com/yhq777/proof-of-merge/v0.2.0/lab/examples/monogram.gif" alt="A single sculpture spells Y from the front and H from the side.">](https://yhq777.github.io/proof-of-merge/lab/?design=monogram)
+### Open source
 
-I cut a row out of the sun and broke the moon. There are 24 places to put a pixel back. Every choice restores the crescent, but only ten hold the sculpture together.
+[**Browse the contribution log →**](https://yhq777.github.io/contributions/?lang=en)　 [中文技术细节](https://yhq777.github.io/contributions/?lang=zh)
 
-[Try the puzzle](https://yhq777.github.io/proof-of-merge/lab/?puzzle=1) · [Watch the 18-second film](https://yhq777.github.io/one-pixel/) · [中文图解](https://yhq777.github.io/one-pixel/?lang=zh)
+| Merged into | What changed |
+| --- | --- |
+| [T3 Code #54378](https://github.com/pingdotgg/t3code/pull/54378) | Matched Git across 270 URL configurations. [Try adding one space.](https://yhq777.github.io/?lang=en#t3) |
+| [Orca #65625](https://github.com/stablyai/orca/pull/65625) | Open a PR worktree when the remote-tracking ref is missing locally. |
+| [webvtt-py #268](https://github.com/glut23/webvtt-py/pull/268) | Keep the winning text color when exporting subtitles. |
+| [pyducklake #132](https://github.com/jghoman/pyducklake/pull/132) | Preserve punctuation and quotes in nested DuckDB field names. |
+| [SmartSearch #92](https://github.com/konbakuyomu/smartsearch/pull/92) | Distinguish a reachable API from evidence of a web search. |
 
-I made both loops in [Shape Lab](https://github.com/yhq777/proof-of-merge). [Draw your own pair](https://yhq777.github.io/proof-of-merge/lab/), export a GIF or 3D model in your browser, and [share what you made](https://github.com/yhq777/proof-of-merge/discussions/1).
+### Tools I use
 
-### Tools
-
-- [wtproof](https://github.com/yhq777/wtproof) checks what a clean Git status can hide, including edits to tracked files across worktrees.
-- [Jianying Subtitles](https://github.com/yhq777/jianying-subtitle-agent) helps editors catch dropped conditions, numbers and negations before exporting SRT.
-
-### Recent pull requests
-
-**[T3 Code · merged](https://github.com/pingdotgg/t3code/pull/54378)** — An empty URL and a quoted space led to different Git repositories. I checked the fix against 270 configurations. [Try the two cases](https://yhq777.github.io/#t3) or see [the maintainer’s before and after screenshots](https://github.com/pingdotgg/t3code/pull/54378#issuecomment-7654730584).
-
-- [D3 · dsv](https://github.com/d3/d3-dsv/pull/116) — keep duplicate columns and uneven rows intact when converting CSV and TSV.
-- [FontTools](https://github.com/fonttools/fonttools/pull/4528) — skip geometry in SVG definitions when drawing outlines.
-- [webvtt-py](https://github.com/glut23/webvtt-py/pull/268) — preserve the winning text color when converting styled WebVTT cues to SRT.
-- [pyducklake](https://github.com/jghoman/pyducklake/pull/132) — read quoted DuckDB field names containing commas, spaces or escaped quotes.
-- [npm CLI](https://github.com/npm/cli/pull/10447) — apply a package override when a transitive dependency uses an alias.
-- [Orca](https://github.com/stablyai/orca/pull/65625) — open a PR worktree even when Git has no local remote-tracking ref.
+- [**wtproof**](https://github.com/yhq777/wtproof) checks for local changes that a clean Git status can hide across worktrees.
+- [**Jianying Subtitles**](https://github.com/yhq777/jianying-subtitle-agent) helps editors catch dropped conditions, numbers and negations before exporting SRT.
